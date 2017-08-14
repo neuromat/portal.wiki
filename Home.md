@@ -1,5 +1,5 @@
 # NeuroMat Open Database
-The NeuroMat Open Database is an initiative of NeuroMat (http://neuromat.numec.prp.usp.br) to provide an open free access platform for sharing and retrieval data, metadata and documents from neuroscience experiments.
+The NeuroMat Open Database is an initiative of[NeuroMat](http://neuromat.numec.prp.usp.br) to provide an open free access platform for sharing and retrieval data, metadata and documents from neuroscience experiments.
 
 ## Features
 * The portal allows anyone to easily search, explore, link, download and reuse the data for commercial or non-commercial purposes.
