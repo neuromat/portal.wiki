@@ -3,13 +3,15 @@ The access to the NeuroMat Open Database is public use. The current version supp
 
 The Home page shows a simple and intuitive interface with two principal areas: 
 * [[The search area | Getting-Started#the-search-area]] and 
-* the experiment list area. 
+* [[The experiment list area | Getting-Started#the-experiment-list-area]]. 
 
-In the header and footer is shown a general information about the Neuromat Open database, the user login and site language. To navigate in the site just click on the links that are shown in the home page, each link is a shortcut that allows you to go back to the specific screen:
+In the header is shown the Neuromat link, the user login (used by the Neuromat open database evaluation committee) and the switcher language. In the footer a general information about the Neuromat Open database is presented. To navigate in the site just click on the links that are shown in the home page, each link is a shortcut that allows you to go back to the specific screen:
 
 ![portal](https://github.com/neuromat/portal/blob/master/docs/images/home.png)
 
 ### The search area
-To search a specific experiment 
+To search a specific experiment type a keywords related to the experiment of your interest. If there are results of your search, these will be display below. The sections where the keywords appear are shown in the list of results.  
 
-
+### The experiment list area
+This area exibits a list of experiment available in the database at the moment. The experiment listed here were prevoiusly approved by the Neuromat open database evaluation committee.
+The list displays the follow information about each experiment: title, description, number of participants by group and the view button to view the details of the experiment.
