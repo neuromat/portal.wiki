@@ -14,4 +14,4 @@ To search a specific experiment type a keywords related to the experiment of you
 
 ### The experiment list area
 This area exibits a list of experiment available in the database at the moment. The experiment listed here were prevoiusly approved by the Neuromat open database evaluation committee.
-The list displays the follow information about each experiment: title, description, number of participants by group and the view button to view the details of the experiment.
+The list displays the follow information about each experiment: title, description, number of participants by group and the view button to view the [details of the experiment]().
