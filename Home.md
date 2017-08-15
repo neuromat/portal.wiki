@@ -21,6 +21,6 @@ Through NES, a researcher will be able to send the data and metadata of his/her 
 
 ## See also
 * How to [[send experiment data from NES]] to NeuroMat Open Database.
-* Neuroscience Experiment System (NES) documentation.
-* Neuromat site.
+* [Neuroscience Experiment System (NES) documentation] (https://github.com/neuromat/nes/wiki).
+* [Neuromat](http://neuromat.numec.prp.usp.br) site.
 
