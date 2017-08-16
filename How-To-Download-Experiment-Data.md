@@ -6,6 +6,7 @@ To download the experiment data just click on the button located at Experiment d
 
 The download can be time consuming, a messages is displayed to warning that the downloaded is being  prepared. When the download finished the browser will show zip file is available.
 
+
 ![download button](https://github.com/neuromat/portal/blob/master/docs/images/experiment_detail_section1.png)
 
 
