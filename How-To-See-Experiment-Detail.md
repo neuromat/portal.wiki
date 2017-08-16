@@ -13,12 +13,12 @@ The section 1 shows the following information:
 The section 2 shows the following information:
 * Related study link : This link shows information about the study that the experiment belong to. When click this link is displayed a modal window (image below) with the follow information:
  
-    * title: name of the study.
-    * description: description of the study
-    * Responsible researcher: information about the researcher that is responsible for the study.
-    * start and end date: dates when the study started and finished.
-    * contributors: information of the researchers that collaborated in the study (person, team, coordinator).
-    * keywords: keywords that were registered and  related to the study.
+    * the title of the study.
+    * the description of the study
+    * the name of the researcher that is responsible for the study.
+    * the dates when the study started and finished.
+    * the contributors, that displays information of the researchers that collaborated in the study as name, team and if is coordinator or not.
+    * the keywords that were registered and  related to the study.
  
 ![study detail](https://github.com/neuromat/portal/blob/master/docs/images/study_modal_window.png)
 
