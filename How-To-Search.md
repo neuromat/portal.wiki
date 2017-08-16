@@ -1,0 +1,6 @@
+# How to search in Neuromat Open Database
+
+The search functionality provide a simple and advanced search.
+
+* Simple search
+* Advanced search
