@@ -5,7 +5,7 @@ The Home page shows a simple and intuitive interface that includes a header and 
 * [[The search area | Getting-Started#the-search-area]] and 
 * [[The experiment list area | Getting-Started#the-experiment-list-area]]. 
 
-In the header is shown the Neuromat link, the user login (used by the Neuromat open database evaluation committee) and the switcher language. In the footer, general information about the Neuromat Open database is shown. To navigate in the site just click on the links that are shown in the home page, each link is a shortcut that allows you to go back to the specific screen:
+In the header is shown the Neuromat link, the user login (used by the Neuromat open database evaluation committee) and the switcher language. In the footer, general information about the Neuromat Open database is shown. To navigate in the site just click on the links that are shown in the home page, each link is a shortcut that allows you to go back to the specific screen. The header and footer are kept on the course of navigation of the site:
 
 ![portal](https://github.com/neuromat/portal/blob/master/docs/images/home.png)
 
