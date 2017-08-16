@@ -2,10 +2,15 @@
 Through this menu is posible to see all the data stored in a experiment. This page is organized in three main section to  display the details of the experiment.
 
 ![experiment detail](https://github.com/neuromat/portal/blob/master/docs/images/experiment_detail_page.png)
+
+
 The section 1 shows the following information:
 * title: name of the experiment.
 * description of the experiment.
 * project info link: link to project site if it exist. This link shows information about the study that the experiment belong to. When click this link is displayed a modal window with the follow information:
+
+![study detail](https://github.com/neuromat/portal/blob/master/docs/images/study_modal_window.png)
+ 
     * title: name of the study.
     * description: description of the study
     * Responsible researcher: information about the researcher that is responsible for the study.
