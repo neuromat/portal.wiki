@@ -21,12 +21,25 @@ The section 2 shows the following information:
  
 ![study detail](https://github.com/neuromat/portal/blob/master/docs/images/study_modal_window.png)
 
-In the right side is shown:
+In the right side of section 2 is shown:
 * data acquisition state info: in the right side is shown information about the collected data.
 * download button: in the right side is shown the button to do download of all experiment data.
 
-The section 3 shows information 
+The section 3 is composed by 3 tabs (Statistics, Groups, Settings), as shown in the image below. 
 
+![statistic image](https://github.com/neuromat/portal/blob/master/docs/images/statistics_section.png)
+
+The statistics tab: it contains two graphics, one to displays the information about genre and another one to displays information about the number of participants by age.
+
+The Groups tab: it shows information related to the groups of participants of the experiment. By each group is displayed a reduced image of the experimental protocol, this image can be expanded in a modal window by click on it. Also is shown the title of group and the number of participants.
+
+In the right side is the button "Details" that shows the textual description of the experimental protocol.
+
+![group image](https://github.com/neuromat/portal/blob/master/docs/images/group_section.png)
+
+"The settings tab: it shows information about the metadata of the experiment as the title and description of the equipments that were used to collect data,  as well as description of its configurations. Each setting has a identification according the data belong, e.g. "EEG Settings".
+
+![settings image](https://github.com/neuromat/portal/blob/master/docs/images/statistics_section.png)
 
 ***
 
