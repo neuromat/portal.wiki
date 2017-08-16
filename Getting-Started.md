@@ -14,7 +14,13 @@ To search a specific experiment, type a keywords related to the experiment of yo
 
 ### The experiment list area
 This area exibits the experiments available in the database at the moment. 
-It displays the follow information about each experiment: title, description, number of participants by group and the view button to view the [details of the experiment](https://github.com/neuromat/portal/wiki/Experiment-Detail).
+It displays the follow information about each experiment: 
+* title: name of the experiment 
+* description: description about the experiment. 
+* number of participants by group
+* experiment version: the first version is created in the first send of data. For each new data send for the same experiment, a new version will be created. 
+* the view button to view the [details of the experiment](https://github.com/neuromat/portal/wiki/Experiment-Detail).
+
 The experiments listed here were previously approved by the Neuromat open database evaluation committee.
 
 [[Back to home | home]]
