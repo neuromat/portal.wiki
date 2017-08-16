@@ -1,5 +1,5 @@
 # Getting Started
-The access to the NeuroMat Open Database is public use. The current version support neuroscience experiments developed by researchers. Click on the [link](http://portal-dev.numec.prp.usp.br/)to see the demostration enviroment. 
+The access to the NeuroMat Open Database is public use. The current version support neuroscience experiments developed by researchers. Click on the [link](http://portal-dev.numec.prp.usp.br/) to see the demostration enviroment. 
 
 The Home page shows a simple and intuitive interface with two principal areas: 
 * [[The search area | Getting-Started#the-search-area]] and 
