@@ -37,7 +37,7 @@ In the right side is the button "Details" that shows the textual description of 
 
 ![group image](https://github.com/neuromat/portal/blob/master/docs/images/group_section.png)
 
-"The settings tab: it shows information about the metadata of the experiment as the title and description of the equipments that were used to collect data,  as well as description of its configurations. Each setting has a identification according the data belong, e.g. "EEG Settings".
+"The settings tab: it shows information about the metadata of the experiment as the title and description of the equipments that were used to collect data,  as well as description of its configurations. Each setting has a identification according the data belong, e.g. "EEG Settings", that is shown in a image below.
 
 ![settings image](https://github.com/neuromat/portal/blob/master/docs/images/settings_section.png)
 
