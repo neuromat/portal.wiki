@@ -1,5 +1,5 @@
 # Experiment Detail
-Through this menu is posible to see all the data stored in a experiment. This page is organized in three main section to  display the details of the experiment.
+Through this menu is posible to see all the data stored in a experiment. This page is organized in three main section to  display the details of the experiment, as is shown in the image below.
 
 ![experiment detail](https://github.com/neuromat/portal/blob/master/docs/images/experiment_detail_page.png)
 
@@ -10,7 +10,7 @@ The section 1 shows the following information:
 * project info link: link to project site if it exist. 
 
 The section 2 shows the following information:
-* Related study link : This link shows information about the study that the experiment belong to. When click this link is displayed a modal window with the follow information:
+* Related study link : This link shows information about the study that the experiment belong to. When click this link is displayed a modal window (image below) with the follow information:
  
     * title: name of the study.
     * description: description of the study
@@ -33,7 +33,7 @@ The statistics tab: it contains two graphics, one to displays the information ab
 
 The Groups tab: it shows information related to the groups of participants of the experiment. By each group is displayed a reduced image of the experimental protocol, this image can be expanded in a modal window by click on it. Also is shown the title of group and the number of participants.
 
-In the right side is the button "Details" that shows the textual description of the experimental protocol.
+In the right side is the button "Details" that shows the textual description of the experimental protocol. The image below shows a screen shot of this tab.
 
 ![group image](https://github.com/neuromat/portal/blob/master/docs/images/group_section.png)
 
