@@ -5,9 +5,10 @@ Through this menu is posible to see all the data stored in a experiment. This pa
 
 
 The section 1 shows the following information:
-* title: name of the experiment.
-* description of the experiment.
-* project info link: link to project site if it exist. 
+* the title of the experiment.
+* the description of the experiment.
+* the project info link to project site if it exist. 
+* the button to back to home page.
 
 The section 2 shows the following information:
 * Related study link : This link shows information about the study that the experiment belong to. When click this link is displayed a modal window (image below) with the follow information:
