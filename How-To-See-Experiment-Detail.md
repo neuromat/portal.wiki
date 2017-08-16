@@ -7,9 +7,10 @@ Through this menu is posible to see all the data stored in a experiment. This pa
 The section 1 shows the following information:
 * title: name of the experiment.
 * description of the experiment.
-* project info link: link to project site if it exist. This link shows information about the study that the experiment belong to. When click this link is displayed a modal window with the follow information:
+* project info link: link to project site if it exist. 
 
-![study detail](https://github.com/neuromat/portal/blob/master/docs/images/study_modal_window.png)
+The section 2 shows the following information:
+* Related study link : This link shows information about the study that the experiment belong to. When click this link is displayed a modal window with the follow information:
  
     * title: name of the study.
     * description: description of the study
@@ -17,11 +18,14 @@ The section 1 shows the following information:
     * start and end date: dates when the study started and finished.
     * contributors: information of the researchers that collaborated in the study (person, team, coordinator).
     * keywords: keywords that were registered and  related to the study.
-    * data acquisition state info: in the right side is shown information about the collected data.
-    * download button: in the right side is shown the button to do download of all experiment data.
  
+![study detail](https://github.com/neuromat/portal/blob/master/docs/images/study_modal_window.png)
 
-The section 2 shows information 
+In the right side is shown:
+* data acquisition state info: in the right side is shown information about the collected data.
+* download button: in the right side is shown the button to do download of all experiment data.
+
+The section 3 shows information 
 
 
 ***
