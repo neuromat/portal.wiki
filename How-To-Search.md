@@ -4,3 +4,5 @@ The search functionality provide a simple and advanced search.
 
 * Simple search
 * Advanced search
+
+[[Back to home | home]]
