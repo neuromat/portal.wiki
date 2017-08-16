@@ -23,7 +23,7 @@ The section 2 shows the following information:
 ![study detail](https://github.com/neuromat/portal/blob/master/docs/images/study_modal_window.png)
 
 In the right side of section 2 is shown:
-* data acquisition state info: in the right side is shown information about the collected data.
+* the data acquisition state information about the collected data.
 * download button: in the right side is shown the button to do download of all experiment data.
 
 The section 3 is composed by 3 tabs (Statistics, Groups, Settings), as shown in the image below. 
