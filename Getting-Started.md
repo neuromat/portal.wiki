@@ -10,7 +10,7 @@ In the header is shown the Neuromat link, the user login (used by the Neuromat o
 ![portal](https://github.com/neuromat/portal/blob/master/docs/images/home.png)
 
 ### The search area
-To search a specific experiment, type a keywords related to the experiment of your interest. If there are results of your search, these will be display below.   
+To search a specific experiment, type a keywords related to the experiment of your interest. If there are results of your search, these will be display below. Click [[here | How-To-Search]] for more information about how to search a specific experiment.  
 
 ### The experiment list area
 This area exibits the experiments available in the database at the moment. The experiments listed here were prevoiusly approved by the Neuromat open database evaluation committee.
