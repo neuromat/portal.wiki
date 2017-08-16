@@ -3,7 +3,7 @@
 In this section will be described the main functionalities that this site provide:
 
 * [[How to search a experiment | How-To-Use#search-a-experiment]]
-* [[How to see the experiment details | ]]
+* [[How to see the experiment details | Experiment-detail ]]
 * Download experiment data
 
 ## Search a experiment
