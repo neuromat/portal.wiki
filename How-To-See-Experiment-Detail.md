@@ -1,6 +1,7 @@
 # Experiment Detail
 Through this menu is posible to see all the data stored in a experiment. This page is organized in three main section to  display the details of the experiment.
 
+![experiment detail](https://github.com/neuromat/portal/blob/master/docs/images/experiment_detail_page.png)
 The section 1 shows the following information:
 * title: name of the experiment.
 * description of the experiment.
