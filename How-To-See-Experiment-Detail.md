@@ -5,14 +5,14 @@ The section 1 shows the following information:
 * title: name of the experiment.
 * description of the experiment.
 * project info link: link to project site if it exist. This link shows information about the study that the experiment belong to. When click this link is displayed a modal window with the follow information:
-* title: name of the study.
-* description: description of the study
-* Responsible researcher: information about the researcher that is responsible for the study.
-* start and end date: dates when the study started and finished.
-* contributors: information of the researchers that collaborated in the study (person, team, coordinator).
-* keywords: keywords that were registered and  related to the study.
-* data acquisition state info: in the right side is shown information about the collected data.
-* download button: in the right side is shown the button to do download of all experiment data.
+  * title: name of the study.
+  * description: description of the study
+  * Responsible researcher: information about the researcher that is responsible for the study.
+  * start and end date: dates when the study started and finished.
+  * contributors: information of the researchers that collaborated in the study (person, team, coordinator).
+  * keywords: keywords that were registered and  related to the study.
+  * data acquisition state info: in the right side is shown information about the collected data.
+  * download button: in the right side is shown the button to do download of all experiment data.
  
 
 The section 2 shows information 
