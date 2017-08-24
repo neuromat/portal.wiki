@@ -13,10 +13,17 @@ PORTAL_API = {
     'PASSWORD': ''
 }
 
-1. URL: it refers the url that the local where the installation of NES was configured.
-1. PORT: it refers the port that the local installation of NES uses
+1. URL: it refers the url base of the NeuroMat site.
+1. PORT: it refers the port that used by the Neuromat site.
 1. USER: user on the portal
 1. PASSWORD: password of the user 
+
+Exemplo:
+
+    'URL': 'http://portal-dev.numec.prp.usp.br/',
+    'PORT': '80',
+    'USER': '',
+    'PASSWORD': ''
 
 ## Experiment configuration
 To send experiment data from NES, each experiment must to be setting as public. This can be done in the experiment page, as is shown in the figure below. 
