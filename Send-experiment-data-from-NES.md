@@ -13,7 +13,7 @@ PORTAL_API = {
     'PASSWORD': ''
 }
 
-1. URL: it refers the url base of the NeuroMat site.
+1. URL: it refers the url base of the NeuroMat open database site.
 1. PORT: it refers the port that used by the Neuromat site.
 1. USER: user on the portal
 1. PASSWORD: password of the user 
