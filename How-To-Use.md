@@ -8,7 +8,7 @@ In this section will be described the main functionalities that this site provid
 
 * [[How to download experiment data | How-To-Download-Experiment-Data]]
 
-* [[How to send experiment data from NES to NeuroMat open database | ]]
+* [[How to send experiment data from NES to NeuroMat open database | Send-experiment-data-from-NES]]
 
 
 
