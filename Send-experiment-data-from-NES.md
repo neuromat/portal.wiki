@@ -29,7 +29,7 @@ Also there are others information that will be relevant in the moment of evaluat
 
 ## Resend experiment data
 NES allows researchers to resend new data added in an experiment that was sent to the open NeuroMat database. 
-When a new data is added the experiment page will be updated and the resend button appeared in the > "NeuroMat Portal - Experimental data sending> " section. 
+When a new data is added the experiment page will be updated and the resend button appeared in the "NeuroMat Portal - Experimental data sending" section. 
 
   
 
