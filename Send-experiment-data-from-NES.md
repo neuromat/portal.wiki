@@ -28,13 +28,14 @@ PORTAL_API = {
 }
 
 ## Experiment configuration
-To send experiment data from NES, each experiment must to be setting as public. This can be done in the experiment page, as is shown in the figure below. 
+To send experiment data from NES, each experiment must to be setting as public. This can be done in the experiment page, edit this page and click in the option "Is public". The figure below shows the experiment page in edition mode. 
 
 ![Send experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Send%20experiment%20data%20from%20NES.png)
 
-Edit this page and click in the option "Is public" that is shown in the experiment page (figure shown above). After change the experiment to public will appear a section to send experiment data, as the figure shown below:
+After change the experiment to 'Is public', it will appear a section to send experiment data, as the figure shown below. Now the researcher can click on the "Send to portal" button and their experiment data will be schedule to be send to NeuroMat open database.
 
 ![section of send experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Send%20experiment%20data%20section.png)
+
 
 Also there are others information that will be relevant in the moment of evaluation of the experiment by the trustees and we recomend to fill:
 1. Project info URL: if the url exists, in this field type the url of the project to which the experiment belongs.
@@ -46,7 +47,7 @@ Also there are others information that will be relevant in the moment of evaluat
 NES allows researchers to resend new data added in an experiment that was sent to the open NeuroMat database. 
 When a new data is added the experiment page will be updated and the resend button appeared in the "NeuroMat Portal - Experimental data sending" section. 
 
-  
+![resend experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Resend%20experiment%20data%20from%20NES.png)
 
 ***
 
