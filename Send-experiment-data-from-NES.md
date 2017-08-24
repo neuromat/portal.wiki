@@ -5,8 +5,10 @@ A system configuration must to be performed before sending experiment data from 
 
 ## Portal API configuration
 PORTAL_API = {
-    'URL': '', 
+    'URL': '',
+ 
     'PORT': '',
+
     'USER': '',
     'PASSWORD': ''
 }
