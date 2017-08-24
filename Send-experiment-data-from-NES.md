@@ -18,12 +18,14 @@ PORTAL_API = {
 1. USER: user on the portal
 1. PASSWORD: password of the user 
 
-Exemplo:
+Example:
+PORTAL_API = {
 
     'URL': 'http://portal-dev.numec.prp.usp.br/',
     'PORT': '80',
     'USER': '',
     'PASSWORD': ''
+}
 
 ## Experiment configuration
 To send experiment data from NES, each experiment must to be setting as public. This can be done in the experiment page, as is shown in the figure below. 
