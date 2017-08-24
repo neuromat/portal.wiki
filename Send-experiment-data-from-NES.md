@@ -30,6 +30,7 @@ PORTAL_API = {
 ## Experiment configuration
 To send experiment data from NES, each experiment must to be setting as public. This can be done in the experiment page, as is shown in the figure below. 
 
+![Send experiment data screenshot](Send experiment data from NES.png)
 
 Also there are others information that will be relevant in the moment of evaluation of the experiment by the trustees and we recomend to fill:
 1. Project info URL: if the url exists, in this field type the url of the project to which the experiment belongs.
