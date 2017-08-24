@@ -1,7 +1,7 @@
 # How to send experiment data from NES to the Neuromat Open database
 
 ## System configuration
-A system configuration must to be performed before sending experiment data from NES to the Neuromat Open database, to do this update the settings.py file with the lines below:
+A system configuration must to be performed before sending experiment data from NES to the Neuromat Open database, to do this update the settings.py file of the NES local installation with the lines below:
 
 -- Portal API configuration --
 
@@ -14,9 +14,9 @@ PORTAL_API = {
 }
 
 1. URL: it refers the url base of the NeuroMat open database site.
-1. PORT: it refers the port that used by the Neuromat site.
+1. PORT: it refers the port used by the Neuromat site.
 1. USER: user on the portal
-1. PASSWORD: password of the user 
+1. PASSWORD: password of the user on the portal
 
 Example:
 PORTAL_API = {
