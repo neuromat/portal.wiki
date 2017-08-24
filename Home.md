@@ -4,7 +4,7 @@ The NeuroMat Open Database is an initiative of [NeuroMat](http://neuromat.numec.
 ## Features
 * The portal allows anyone to easily search, explore, link, download and reuse the data for any purposes.
 * All the experiment data is anonimyzed.
-* Versioning is performed for experimental data that Portal receives. A new version of experiment wiil be created each time the researcher send new data to include in a existent experiment. This will allow the user, at any time in future, to be able to retrieve a specific version.
+* Versioning is performed for experimental data that Portal receives. A new version of experiment will be created each time the researcher send new data to include in a existent experiment. This will allow the user, at any time in future, to be able to retrieve a specific version.
 
 ## Terms of reuse
 This website is an attempt in promoting free, mostly open source projects that can be used for scientific projects. The NeuroMat Open Database is licensed under a Creative Commons License.
