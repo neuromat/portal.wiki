@@ -11,6 +11,11 @@ PORTAL_API = {
     'PASSWORD': ''
 }
 
+1. URL: this refers the url that the local installation of NES is configured
+1. PORT: refers the port that the local installation of NES uses
+1. USER: user on the portal
+1. PASSWORD: password of the user 
+
 ## Experiment configuration
 To send experiment data from NES, each experiment must to be setting as public. This can be done in the experiment page, as is shown in the figure below. 
 
@@ -18,8 +23,12 @@ To send experiment data from NES, each experiment must to be setting as public. 
 Also there are others information that will be relevant in the moment of evaluation of the experiment by the trustees:
 1. Project info URL: if the url exists, in this field put the url of the project to which the experiment belongs .
 1. URL of the project approved by the ethics committee: in this field, put the url that refers the ethics committee.
-1. Project file approved by the ethics committee: 
-1. Data acquisition is concluded: 
+1. Project file approved by the ethics committee: here is upload the file of the approval by the ethics committe.
+1. Data acquisition is concluded: this field is to indicate if the data acquisition of all participant in the experiment is completed.
+
+## Resend experiment data
+NES allows researchers to resend new data added in an experiment that was sent to the open NeuroMat database. 
+When a new data is added the experiment page will be updated and the resend button appeared in the "NeuroMat Portal - Experimental data sending" section. 
 
   
 
