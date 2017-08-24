@@ -32,6 +32,10 @@ To send experiment data from NES, each experiment must to be setting as public. 
 
 ![Send experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Send%20experiment%20data%20from%20NES.png)
 
+Edit this page and click in the option "Is public" that is shown in the experiment page (figure shown above). After change the experiment to public will appear a section to send experiment data, as the figure shown below:
+
+![section of send experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Send%20experiment%20data%20section.png)
+
 Also there are others information that will be relevant in the moment of evaluation of the experiment by the trustees and we recomend to fill:
 1. Project info URL: if the url exists, in this field type the url of the project to which the experiment belongs.
 1. URL of the project approved by the ethics committee: in this field, type the url that refers the ethics committee.
