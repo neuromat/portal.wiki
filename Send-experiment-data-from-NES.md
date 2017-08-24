@@ -32,7 +32,7 @@ To send experiment data from NES, each experiment must to be setting as public. 
 
 
 Also there are others information that will be relevant in the moment of evaluation of the experiment by the trustees and we recomend to fill:
-1. Project info URL: if the url exists, in this field type the url of the project to which the experiment belongs .
+1. Project info URL: if the url exists, in this field type the url of the project to which the experiment belongs.
 1. URL of the project approved by the ethics committee: in this field, type the url that refers the ethics committee.
 1. Project file approved by the ethics committee: here is upload the file of the approval by the ethics committe.
 1. Data acquisition is concluded: this field is to indicate if the data acquisition of all participant in the experiment is completed.
