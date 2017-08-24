@@ -4,6 +4,7 @@
 A system configuration must to be performed before sending experiment data from NES to the Neuromat Open database, to do this update the settings.py file with the lines below:
 
 -- Portal API configuration --
+
 PORTAL_API = {
 
     'URL': '', 
