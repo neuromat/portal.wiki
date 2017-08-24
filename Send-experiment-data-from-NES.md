@@ -11,8 +11,8 @@ PORTAL_API = {
     'PASSWORD': ''
 }
 
-1. URL: this refers the url that the local installation of NES is configured
-1. PORT: refers the port that the local installation of NES uses
+1. URL: it refers the url that the local where the installation of NES was configured.
+1. PORT: it refers the port that the local installation of NES uses
 1. USER: user on the portal
 1. PASSWORD: password of the user 
 
